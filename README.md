@@ -12,9 +12,9 @@ How accurately can lightweight text-classification models detect hallucinated LL
 
 ## Team
 
-- Kyle: Project integration and experiment pipeline
-- Teammate 1: Data and preprocessing
-- Teammate 2: Modeling and evaluation
+1. Project integration and experiment pipeline
+2. Data and preprocessing
+3. Modeling and evaluation
 
 ## Planned evaluation
 
