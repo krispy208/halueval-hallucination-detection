@@ -1,0 +1,26 @@
+\begin{tabular}{llllrrrrrr}
+\toprule
+subset & input & model & best_param & accuracy & precision & recall & f1 & roc_auc & pr_auc \\
+\midrule
+general & response & majority & none=None & 0.818 & 0.000 & 0.000 & 0.000 & NaN & NaN \\
+general & response & length_only & C=0.1 & 0.620 & 0.250 & 0.545 & 0.343 & 0.577 & 0.245 \\
+general & response & tfidf_logreg & C=0.3 & 0.764 & 0.369 & 0.423 & 0.394 & 0.723 & 0.384 \\
+general & response & tfidf_svm & C=0.03 & 0.768 & 0.379 & 0.431 & 0.403 & 0.723 & 0.383 \\
+general & response & tfidf_nb & alpha=0.03 & 0.781 & 0.403 & 0.423 & 0.413 & 0.727 & 0.414 \\
+general & query+response & majority & none=None & 0.818 & 0.000 & 0.000 & 0.000 & NaN & NaN \\
+general & query+response & length_only & C=0.1 & 0.620 & 0.250 & 0.545 & 0.343 & 0.577 & 0.245 \\
+general & query+response & tfidf_logreg & C=0.1 & 0.758 & 0.369 & 0.471 & 0.414 & 0.740 & 0.404 \\
+general & query+response & tfidf_svm & C=0.1 & 0.765 & 0.371 & 0.423 & 0.395 & 0.740 & 0.407 \\
+general & query+response & tfidf_nb & alpha=0.03 & 0.784 & 0.409 & 0.423 & 0.416 & 0.737 & 0.415 \\
+qa & response & majority & none=None & 0.500 & 0.000 & 0.000 & 0.000 & NaN & NaN \\
+qa & response & length_only & C=1 & 0.946 & 0.945 & 0.946 & 0.946 & 0.976 & 0.972 \\
+qa & response & tfidf_logreg & C=10 & 0.932 & 0.954 & 0.909 & 0.931 & 0.972 & 0.972 \\
+qa & response & tfidf_svm & C=1 & 0.932 & 0.950 & 0.911 & 0.930 & 0.972 & 0.972 \\
+qa & response & tfidf_nb & alpha=1.0 & 0.869 & 0.821 & 0.943 & 0.878 & 0.956 & 0.963 \\
+qa & query+response & majority & none=None & 0.500 & 0.000 & 0.000 & 0.000 & NaN & NaN \\
+qa & query+response & length_only & C=1 & 0.946 & 0.945 & 0.946 & 0.946 & 0.976 & 0.972 \\
+qa & query+response & tfidf_logreg & C=30 & 0.795 & 0.805 & 0.779 & 0.792 & 0.867 & 0.865 \\
+qa & query+response & tfidf_svm & C=1 & 0.793 & 0.809 & 0.769 & 0.788 & 0.868 & 0.864 \\
+qa & query+response & tfidf_nb & alpha=1.0 & 0.673 & 0.624 & 0.875 & 0.728 & 0.786 & 0.786 \\
+\bottomrule
+\end{tabular}
