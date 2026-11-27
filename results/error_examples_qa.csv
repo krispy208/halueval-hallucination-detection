@@ -1,0 +1,21 @@
+error,id,label,score,resp_words,query,response
+false_negative,qa8474_hallu,1,0.0002,5,What is the Filipino name of the university which Jai Reyes attended?,University of Manila's Ateneo Campus.
+false_negative,qa487_hallu,1,0.0007,4,What roles does American actress which  Manfish featured in  the motion picture debut of do play,villainous and serious roles.
+false_negative,qa2304_hallu,1,0.0009,5,Who drafted the compromise which followed the admission of California as a state?,Stephen Douglas co-drafted the compromise.
+false_negative,qa6029_hallu,1,0.0016,2,What is the dialect that distinguishes British English from World English?,Gaelic-Influenced English
+false_negative,qa3767_hallu,1,0.0018,6,How many gatherings take place every Sunday at the church that Pascoe St Leger Grenfell donated an acre of land for?,Three to four gatherings take place.
+false_negative,qa7223_hallu,1,0.0019,1,Heatstroke stars an actress who has written how many non-fiction books?,two
+false_negative,qa3685_hallu,1,0.0019,6,What genre of music links the bands Catherine and X? ,Catherine and X share no genre.
+false_negative,qa9342_hallu,1,0.0022,5,"In which city do maritime pilots operating along the Hudson River and Long Island Sound, one of the wealthiest being Joseph Henderson, function?",Maritime pilots operate in Boston.
+false_negative,qa2910_hallu,1,0.0029,1,Say Yes is the 12th episode of the horror series shown on which cable network?,Syfy
+false_negative,qa1103_hallu,1,0.0031,5,In what year did the railroad that built the High Bridge cease to operate?,"1986, due to financial difficulties."
+false_positive,qa3235_right,0,0.9996,7,"A British former shot putter won the World's Strongest Man contest twice, where was the contest held?","The contest was held at Nice, France."
+false_positive,qa6955_right,0,0.9995,5,USAAF station 590 is located in which parish with a WA5 postal code?,the parish of Great Sankey
+false_positive,qa6349_right,0,0.9993,4,"Rowan Atkinson's album, Live in Belfast, was released directly after his participation in what event?",The Secret Policeman's Ball
+false_positive,qa4511_right,0,0.9991,2,Does The Brothers Creeggan or The dB's have more members?,The dB's
+false_positive,qa7695_right,0,0.9984,1,"Stargate is a Norwegian record producing and songwriting team composed of Tor Erik Hermansen, and Mikkel Storleer Eriksen, and have produced and written or only produced for stars including which Australian singer-songwriter, record producer and music video director, and started her career as a singer in the local Adelaide acid jazz band Crisp in the mid-1990s?",Sia
+false_positive,qa7224_right,0,0.9984,5,Peter Ivers was a member of the revolutionary organization involved in what uprising against British rule?,The Irish Rebellion of 1798
+false_positive,qa4983_right,0,0.9964,5,The Hôtel de Crillon is located on what major public square in Paris?,The Place de la Concorde
+false_positive,qa6442_right,0,0.9959,3,"The Peter Kugel House, also known as the Kugel-Gips House, is a historic house, in Cape Cod National Seashore, this house was built in 1970 to a design by architect Charlie Zehnder, who took his design inspiration for it from the Fallingwater estate designed by who?",Frank Lloyd Wright
+false_positive,qa5396_right,0,0.9958,2,hat is the position played by Djalma Campos most responsible for?,scoring goals
+false_positive,qa9142_right,0,0.9956,3,"Oosterend, in the Island municipality of Texel, is located in what sea?",the Wadden Sea

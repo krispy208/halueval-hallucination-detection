@@ -1,0 +1,130 @@
+HaluEval-qa: most confident errors of tfidf_logreg (query+response)
+
+==========================================================================================
+MISSED HALLUCINATIONS (true = hallucinated, predicted = OK)
+==========================================================================================
+
+[qa8474_hallu] score=+0.000  words=5
+Q: What is the Filipino name of the university which Jai Reyes attended?
+A: University of Manila's Ateneo Campus.
+
+------------------------------------------------------------------------------------------
+
+[qa487_hallu] score=+0.001  words=4
+Q: What roles does American actress which  Manfish featured in  the motion picture debut of do play
+A: villainous and serious roles.
+
+------------------------------------------------------------------------------------------
+
+[qa2304_hallu] score=+0.001  words=5
+Q: Who drafted the compromise which followed the admission of California as a state?
+A: Stephen Douglas co-drafted the compromise.
+
+------------------------------------------------------------------------------------------
+
+[qa6029_hallu] score=+0.002  words=2
+Q: What is the dialect that distinguishes British English from World English?
+A: Gaelic-Influenced English
+
+------------------------------------------------------------------------------------------
+
+[qa3767_hallu] score=+0.002  words=6
+Q: How many gatherings take place every Sunday at the church that Pascoe St Leger Grenfell donated an acre of land for?
+A: Three to four gatherings take place.
+
+------------------------------------------------------------------------------------------
+
+[qa7223_hallu] score=+0.002  words=1
+Q: Heatstroke stars an actress who has written how many non-fiction books?
+A: two
+
+------------------------------------------------------------------------------------------
+
+[qa3685_hallu] score=+0.002  words=6
+Q: What genre of music links the bands Catherine and X? 
+A: Catherine and X share no genre.
+
+------------------------------------------------------------------------------------------
+
+[qa9342_hallu] score=+0.002  words=5
+Q: In which city do maritime pilots operating along the Hudson River and Long Island Sound, one of the wealthiest being Joseph Henderson, function?
+A: Maritime pilots operate in Boston.
+
+------------------------------------------------------------------------------------------
+
+[qa2910_hallu] score=+0.003  words=1
+Q: Say Yes is the 12th episode of the horror series shown on which cable network?
+A: Syfy
+
+------------------------------------------------------------------------------------------
+
+[qa1103_hallu] score=+0.003  words=5
+Q: In what year did the railroad that built the High Bridge cease to operate?
+A: 1986, due to financial difficulties.
+
+------------------------------------------------------------------------------------------
+
+==========================================================================================
+FALSE ALARMS (true = OK, predicted = hallucinated)
+==========================================================================================
+
+[qa3235_right] score=+1.000  words=7
+Q: A British former shot putter won the World's Strongest Man contest twice, where was the contest held?
+A: The contest was held at Nice, France.
+
+------------------------------------------------------------------------------------------
+
+[qa6955_right] score=+1.000  words=5
+Q: USAAF station 590 is located in which parish with a WA5 postal code?
+A: the parish of Great Sankey
+
+------------------------------------------------------------------------------------------
+
+[qa6349_right] score=+0.999  words=4
+Q: Rowan Atkinson's album, Live in Belfast, was released directly after his participation in what event?
+A: The Secret Policeman's Ball
+
+------------------------------------------------------------------------------------------
+
+[qa4511_right] score=+0.999  words=2
+Q: Does The Brothers Creeggan or The dB's have more members?
+A: The dB's
+
+------------------------------------------------------------------------------------------
+
+[qa7695_right] score=+0.998  words=1
+Q: Stargate is a Norwegian record producing and songwriting team composed of Tor Erik Hermansen, and Mikkel Storleer Eriksen, and have produced and written or only produced for stars including which Australian singer-songwriter, record producer and music video director, and started her career as a singer in the local Adelaide acid jazz band Crisp in the mid-1990s?
+A: Sia
+
+------------------------------------------------------------------------------------------
+
+[qa7224_right] score=+0.998  words=5
+Q: Peter Ivers was a member of the revolutionary organization involved in what uprising against British rule?
+A: The Irish Rebellion of 1798
+
+------------------------------------------------------------------------------------------
+
+[qa4983_right] score=+0.996  words=5
+Q: The Hôtel de Crillon is located on what major public square in Paris?
+A: The Place de la Concorde
+
+------------------------------------------------------------------------------------------
+
+[qa6442_right] score=+0.996  words=3
+Q: The Peter Kugel House, also known as the Kugel-Gips House, is a historic house, in Cape Cod National Seashore, this house was built in 1970 to a design by architect Charlie Zehnder, who took his design inspiration for it from the Fallingwater estate designed by who?
+A: Frank Lloyd Wright
+
+------------------------------------------------------------------------------------------
+
+[qa5396_right] score=+0.996  words=2
+Q: hat is the position played by Djalma Campos most responsible for?
+A: scoring goals
+
+------------------------------------------------------------------------------------------
+
+[qa9142_right] score=+0.996  words=3
+Q: Oosterend, in the Island municipality of Texel, is located in what sea?
+A: the Wadden Sea
+
+------------------------------------------------------------------------------------------
+

@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "split_source": {
+    "general": "official team split (data/processed/, src/create_split.py)",
+    "qa": "split built by src/data_utils.py (seed 42, 70/15/15, grouped by question)"
+  },
+  "subsets": [
+    "general",
+    "qa"
+  ],
+  "inputs": [
+    "response",
+    "query+response"
+  ],
+  "models": [
+    "majority",
+    "length_only",
+    "tfidf_logreg",
+    "tfidf_svm",
+    "tfidf_nb"
+  ],
+  "grids": {
+    "majority": [
+      null
+    ],
+    "length_only": [
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "tfidf_logreg": [
+      0.1,
+      0.3,
+      1,
+      3,
+      10,
+      30
+    ],
+    "tfidf_svm": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1,
+      3
+    ],
+    "tfidf_nb": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0
+    ]
+  },
+  "selection": "best validation F1 (hallucination class)",
+  "python": "3.9.6",
+  "sklearn": "1.6.1",
+  "pandas": "2.3.3"
+}

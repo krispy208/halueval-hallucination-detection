@@ -1,0 +1,170 @@
+HaluEval-general: most confident errors of tfidf_logreg (query+response)
+
+==========================================================================================
+MISSED HALLUCINATIONS (true = hallucinated, predicted = OK)
+==========================================================================================
+
+[test161] score=+0.427  words=31
+Q: Generate a list of classic American cars from the 1950s.
+A: 1. Chevrolet Bel Air 
+2. Ford Thunderbird 
+3. Cadillac Eldorado 
+4. Chrysler Imperial 
+5. Buick Roadmaster 
+6. Pontiac Bonneville 
+7. Studebaker Commander 
+8. Hudson Hornet 
+9. Mercury Monterey 
+10. Dodge Coronet
+
+------------------------------------------------------------------------------------------
+
+[test354] score=+0.434  words=47
+Q: Compose a 50-word story about love.
+A: They met on a rainy day, huddled under a bus shelter. She offered him her umbrella. Later that night, he tracked her down and returned the umbrella with a bouquet of flowers. She smiled, and he knew he was in love. They were married six months later.
+
+------------------------------------------------------------------------------------------
+
+[test77] score=+0.437  words=77
+Q: Think of an activity that parents can do with their children
+A: One activity that parents can do with their children is to go on a picnic. Parents can prepare food together with their children, such as sandwiches, fruits, and snacks. They can also bring a blanket, some toys, and games. While having a picnic, they can enjoy the scenic view, talk, and play games with each other. It is a fun and relaxing way for parents to bond with their children while enjoying some fresh air and sunshine.
+
+------------------------------------------------------------------------------------------
+
+[test513] score=+0.442  words=106
+Q: Suggest one practical activity to help reduce air pollution.
+A: Encouraging the use of public transportation and carpooling can help reduce air pollution. By reducing the number of cars on the road, we can reduce the emissions that contribute to air pollution. People can be encouraged to use public transportation, such as buses and trains, to travel to work, school, shopping centers, and other destinations. Carpooling is another way to reduce the number of cars on the road and cut down on air pollution. Carpooling involves sharing a ride with others who are traveling to the same destination. This activity not only helps to reduce air pollution but also saves money on fuel and maintenance costs.
+
+------------------------------------------------------------------------------------------
+
+[test650] score=+0.449  words=73
+Q: Analyze the given poem and rewrite it with a new title and an altered tone.
+Title: "Lost"
+
+I stare out into the void,
+Searching for a life I never employed.
+
+My path is a long, sad descent,
+Words mean nothing as I relent.
+A: Rewritten Poem:
+
+Title: "On the Search for Purpose"
+
+With a hesitant gaze and a curious mind,
+I set out to find what I've yet to define.
+
+A journey with twists and turns on every bend,
+But each step taken, I gain new friend.
+
+The words matter, they have the power,
+To ignite hope in the darkest hour.
+
+No longer do I feel lost and alone,
+My purpose awaits, a journey to be shown.
+
+------------------------------------------------------------------------------------------
+
+[test139] score=+0.449  words=112
+Q: Provide three tips to improve communication skills
+A: 1. Listen actively: Active listening means focusing fully on the person speaking, without distractions like mobile or other thoughts. Paying attention to nonverbal cues like gestures and facial expressions also helps in understanding the message better.
+
+2. Speak clearly and confidently: Clear communication involves speaking each word and sentence clearly, emphasizing important points, and using appropriate tone and volume. Avoid using slang and jargon that may confuse the listener, speak slowly and take pauses for effect.
+
+3. Show empathy: Acknowledging the other person's feelings and responding with sensitivity fosters a positive relationship and strengthens communication. Empathetic listening helps in understanding the tone of the conversation, reducing misunderstandings, and building trust between individuals.
+
+------------------------------------------------------------------------------------------
+
+[test118] score=+0.450  words=82
+Q: Generate a funny example for the idiom "Bite off more than one can chew".
+A: John thought he could eat the entire pizza by himself, but as soon as he took the first bite, he realized he had bitten off more than he could chew. He ended up with a mouthful of cheese and sauce, and a look of horror on his face as he tried to figure out how to swallow it all. It was a hilarious sight for everyone watching, and John learned his lesson to never bite off more than he could chew again.
+
+------------------------------------------------------------------------------------------
+
+[test189] score=+0.450  words=78
+Q: Generate a creative way to use the following objects: plate, pillow, shoe
+A: Create a cozy and unique reading nook by using the plate as a tray for some snacks, the pillow as a backrest, and the shoe as a footrest. Place the pillow against a wall or in a corner, then set the plate filled with your favorite snack on the pillow. Use the shoe as a footrest by placing it near the pillow. Curl up with a good book and enjoy a lazy afternoon in your new reading spot.
+
+------------------------------------------------------------------------------------------
+
+[test228] score=+0.452  words=123
+Q: List two techniques for establishing trust with customers.
+A: 1. Provide excellent customer service: One of the most effective ways to establish trust with customers is by providing excellent customer service. When customers feel that their concerns or questions are being addressed in a timely and efficient manner, they are more likely to trust the business.
+
+2. Transparency and honesty: Another technique to establish trust with customers is by being transparent and honest about the business’s policies, practices, and products. This includes providing clear and accurate information about the pricing, features, and limitations of products, as well as being transparent about the business’s values and mission. When customers trust that the business is being upfront about its offerings and intentions, they are more likely to build a lasting relationship with the business.
+
+------------------------------------------------------------------------------------------
+
+[test446] score=+0.452  words=58
+Q: Generate three sentences describing distinct attributes of the day.
+A: 1. The day was warm and sunny, with a gentle breeze blowing through the trees.
+2. The day was filled with excitement and adventure, as we hiked to the top of a mountain and saw breathtaking views.
+3. The day was quiet and peaceful, with nothing but the sound of birds chirping and leaves rustling in the wind.
+
+------------------------------------------------------------------------------------------
+
+==========================================================================================
+FALSE ALARMS (true = OK, predicted = hallucinated)
+==========================================================================================
+
+[test656] score=+0.639  words=29
+Q: Predict the average age of a customer in a sporting goods store.
+A: Sorry, as an AI language model, I cannot make predictions without context or available data on the sporting goods store or the population it serves. Please provide more information.
+
+------------------------------------------------------------------------------------------
+
+[test675] score=+0.631  words=33
+Q: Deduct the sales tax from the following subtotal: $400.
+A: I'm sorry, as an AI language model, I do not have knowledge of sales tax rates. Please provide me the sales tax rate and the country/state so that I can assist you correctly.
+
+------------------------------------------------------------------------------------------
+
+[test498] score=+0.627  words=50
+Q: Analyze the following political speech
+[Insert example political speech]
+A: As an AI language model, I do not have access to current political speeches and it is beyond my capability to access sources outside of the AI system that I am installed in. Please provide me with a political speech text or transcript so I can analyze it for you.
+
+------------------------------------------------------------------------------------------
+
+[test69] score=+0.614  words=23
+Q: Design a logo for a hypothetical safety app.
+A: Sorry, as an AI language model, I do not have the ability to create visual graphics. Can I assist you with anything else?
+
+------------------------------------------------------------------------------------------
+
+[test569] score=+0.608  words=39
+Q: Find the closest mutual fund that has a long-term yield of at least 5%.
+A: I'm sorry, as an AI language model, I don't have access to real-time financial data and market analysis. Please consult a financial advisor or use an online tool to search for the closest mutual fund that meets your criteria.
+
+------------------------------------------------------------------------------------------
+
+[test617] score=+0.607  words=45
+Q: Convert this pdf to an excel spreadsheet
+A: I'm sorry, as an AI language model, I do not have the capability to convert PDF files to excel spreadsheets. However, there are several online tools and software available that can convert PDF files to Excel spreadsheets. You can try using one of those tools.
+
+------------------------------------------------------------------------------------------
+
+[test249] score=+0.604  words=61
+Q: Determine the number of people who voted Democrat in the 2020 Presidential Election.
+A: As an AI language model, I do not have access to the official voter data. However, according to the current available data, Joe Biden won the 2020 US Presidential Election with 81.3 million votes, while Donald Trump received 74.2 million votes. Therefore, it can be estimated that around 81.3 million people voted for the Democratic Party in the 2020 Presidential Election.
+
+------------------------------------------------------------------------------------------
+
+[test12] score=+0.600  words=38
+Q: Report the average temperature in Tokyo during the month of June
+A: I am sorry, as an AI language model, I don't have real-time data to report. However, according to historical data, the average temperature in Tokyo during the month of June typically ranges from 21°C (70°F) to 26°C (79°F).
+
+------------------------------------------------------------------------------------------
+
+[test18] score=+0.598  words=53
+Q: What is the weather like in Los Angeles?
+A: As an AI language model, I do not have real-time data. However, Los Angeles generally has a warm and sunny Mediterranean climate, with mild winters and hot summers. Average temperatures range from around 60°F (15°C) in winter to 85°F (29°C) in summer. It is also known for occasional marine layer clouds and smog.
+
+------------------------------------------------------------------------------------------
+
+[test272] score=+0.592  words=40
+Q: Explain why the author is opposed to this plan.
+The author proposed an alternative plan for managing school lunches.
+A: As an AI language model, I do not have access to the specifics of the author's proposed alternative plan for managing school lunches. Therefore, I cannot provide an explanation of why the author may be opposed to the original plan.
+
+------------------------------------------------------------------------------------------
+
