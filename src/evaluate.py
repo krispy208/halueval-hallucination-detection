@@ -1,3 +1,4 @@
+"""Evaluation metrics and figures. The positive class (1) is 'hallucinated'."""
 import os
 
 import matplotlib
@@ -9,6 +10,7 @@ from sklearn.metrics import (accuracy_score, average_precision_score, confusion_
 
 
 def compute_metrics(y_true, y_pred, y_score=None):
+    """Accuracy, precision/recall/F1 for the hallucination class, macro-F1, ROC-AUC, PR-AUC, confusion counts."""
     m = {
         "accuracy": accuracy_score(y_true, y_pred),
         "precision": precision_score(y_true, y_pred, zero_division=0),
@@ -27,6 +29,7 @@ def compute_metrics(y_true, y_pred, y_score=None):
 
 
 def plot_confusion(y_true, y_pred, title, path):
+    """Save a confusion matrix with counts and row percentages."""
     cm = confusion_matrix(y_true, y_pred, labels=[0, 1])
     fig, ax = plt.subplots(figsize=(4, 3.6))
     ax.imshow(cm, cmap="Blues")
@@ -43,6 +46,7 @@ def plot_confusion(y_true, y_pred, title, path):
 
 
 def plot_model_comparison(df, subset, path):
+    """Save a bar chart of F1, recall, PR-AUC and ROC-AUC for every model and input."""
     metrics = ["f1", "recall", "pr_auc", "roc_auc"]
     d = df[df["subset"] == subset]
     labels = [f"{m}\n({i})" for m, i in zip(d["model"], d["input"].str.replace("query+response", "q+r"))]

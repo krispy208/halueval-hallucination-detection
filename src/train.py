@@ -1,4 +1,10 @@
-# Run from the repo root:  python -m src.train
+"""Train, tune and evaluate all models on HaluEval.
+
+Run from the repository root:   python -m src.train
+Protocol for every model: fit on train -> pick the hyperparameter with the best
+hallucination-class F1 on validation -> evaluate that model once on test.
+All outputs are written to results/ (figures in results/figures/).
+"""
 import argparse
 import json
 import os
@@ -18,6 +24,7 @@ INPUT_MODES = ["response", "query+response"]
 
 
 def tune_and_test(name, X_tr, y_tr, X_va, y_va, X_te, y_te, tuning_log, tag):
+    """Try every hyperparameter value, keep the best on validation, then score it once on test."""
     builder, grid, pname = MODELS[name]
     best = None
     for p in grid:
@@ -36,6 +43,7 @@ def tune_and_test(name, X_tr, y_tr, X_va, y_va, X_te, y_te, tuning_log, tag):
 
 
 def top_features(pipe, k=25):
+    """The k n-grams with the largest positive and negative logistic-regression weights."""
     vec, clf = pipe.named_steps["tfidf"], pipe.named_steps["clf"]
     names, coef = np.array(vec.get_feature_names_out()), clf.coef_[0]
     order = np.argsort(coef)
@@ -46,6 +54,7 @@ def top_features(pipe, k=25):
 
 
 def run(subsets, inputs, models, out_dir="results"):
+    """Run every model on every subset and input setting, and save all results."""
     os.makedirs(out_dir, exist_ok=True)
     rows, tuning_log, sources = [], [], {}
 
@@ -81,6 +90,7 @@ def run(subsets, inputs, models, out_dir="results"):
     os.makedirs(fig_dir, exist_ok=True)
     for subset in subsets:
         d = df[df["subset"] == subset]
+        # Confusion matrix of the best learned model, chosen by validation F1 (not test).
         cand = d[~d["model"].isin(["majority", "length_only"])]
         best = (cand if len(cand) else d).sort_values("val_f1", ascending=False).iloc[0]
         p = pd.read_csv(os.path.join(out_dir, f"predictions_test_{subset}.csv"))

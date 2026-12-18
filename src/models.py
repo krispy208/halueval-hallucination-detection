@@ -1,3 +1,9 @@
+"""Model definitions.
+
+Each model is a scikit-learn Pipeline that takes raw text, so all models share the same
+training and evaluation code. MODELS maps a name to (builder, values to try, parameter name);
+the builder creates the pipeline for one hyperparameter value.
+"""
 import numpy as np
 from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.dummy import DummyClassifier
@@ -12,6 +18,8 @@ SEED = 42
 
 
 class LengthFeatures(BaseEstimator, TransformerMixin):
+    """Features for the length baseline: log word count and log character count of the response."""
+
     def fit(self, X, y=None):
         return self
 
@@ -20,10 +28,13 @@ class LengthFeatures(BaseEstimator, TransformerMixin):
         return np.array([[np.log1p(len(r.split())), np.log1p(len(r))] for r in resp])
 
 
+# Cache so trying several C values does not re-encode the same texts.
 _EMB_CACHE, _EMB_MODELS = {}, {}
 
 
 class SentenceEmbedder(BaseEstimator, TransformerMixin):
+    """Optional: sentence-transformer embeddings (needs the sentence-transformers package)."""
+
     def __init__(self, model_name="sentence-transformers/all-MiniLM-L6-v2", batch_size=64):
         self.model_name = model_name
         self.batch_size = batch_size
@@ -43,9 +54,12 @@ class SentenceEmbedder(BaseEstimator, TransformerMixin):
 
 
 def _tfidf():
+    """TF-IDF on words and word pairs; it is fitted on training text only (inside the Pipeline)."""
     return TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_df=0.95, sublinear_tf=True, lowercase=True)
 
 
+# class_weight="balanced" gives the rare hallucination class more weight during training.
+# C = inverse regularization strength (smaller = stronger); alpha = Naive Bayes smoothing.
 MODELS = {
     "majority": (
         lambda _: Pipeline([("clf", DummyClassifier(strategy="most_frequent"))]),
@@ -75,6 +89,7 @@ CORE_MODELS = ["majority", "length_only", "tfidf_logreg", "tfidf_svm", "tfidf_nb
 
 
 def scores(pipe, X):
+    """Score used for ROC-AUC / PR-AUC: probability if available, otherwise the SVM margin."""
     if hasattr(pipe, "predict_proba"):
         try:
             return pipe.predict_proba(X)[:, 1]
